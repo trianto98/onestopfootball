@@ -39,6 +39,27 @@ data class UserEntity(
     @ColumnInfo(name = "password_iterations")
     val passwordIterations: Int,
 
+    @ColumnInfo(name = "avatar_id", defaultValue = "NULL")
+    val avatarId: String? = null,
+
+    @ColumnInfo(name = "favorite_team_id", defaultValue = "NULL")
+    val favoriteTeamId: Int? = null,
+
+    @ColumnInfo(name = "favorite_team_name", defaultValue = "NULL")
+    val favoriteTeamName: String? = null,
+
+    @ColumnInfo(name = "favorite_team_logo", defaultValue = "NULL")
+    val favoriteTeamLogo: String? = null,
+
+    @ColumnInfo(name = "favorite_league_id", defaultValue = "NULL")
+    val favoriteLeagueId: Int? = null,
+
+    @ColumnInfo(name = "favorite_league_name", defaultValue = "NULL")
+    val favoriteLeagueName: String? = null,
+
+    @ColumnInfo(name = "is_active", defaultValue = "0")
+    val isActive: Boolean = false,
+
     @ColumnInfo(name = "created_at")
     val createdAt: Long = System.currentTimeMillis()
 )
